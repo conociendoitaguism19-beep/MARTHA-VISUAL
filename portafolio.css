@@ -1,0 +1,66 @@
+@charset "UTF-8";
+/* CSS Document */
+
+body {
+   /* tipografia */
+    font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", "serif";
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background-color: #fefefe ;
+  color: #333;
+}
+
+header {
+ /* color de fondo */
+    background: #c382f1 ;
+  color: white;
+  padding: 2rem;
+  text-align: center;
+}
+
+nav {
+  
+    background: #9805fd ;
+  color: white;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  display: inline-block;
+  margin: 0 1rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 2rem;
+  max-width: 900px;
+  margin: auto;
+}
+
+.proyecto {
+  background: #ebcffa;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+footer {
+ /* color de la letra */
+    background: #333;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
